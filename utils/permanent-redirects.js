@@ -25,6 +25,12 @@ const PERMANENT_REDIRECTS = [
     destination: '/attorneys',
     permanent: true,
   },
+  // Job closed (firm, 08.12.2026): the posting is a draft in WordPress.
+  {
+    source: '/careers/litigation-paralegal',
+    destination: '/careers',
+    permanent: true,
+  },
   {
     source: '/location',
     destination: '/location/little-falls',
